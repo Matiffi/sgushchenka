@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сгущёнка — от этикетки до последней капли</title>
+<meta name="description" content="Интерактивная история знакомой с детства сине-белой банки. 3D-проект Matiffi.">
+<link rel="preload" href="./oswald.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="icon" href="./matiffi.svg?v=matiffi-milk-2">
+  <script type="module" crossorigin src="./assets/index-DjnpCnCX.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/state-C3nb0OHE.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-DH7j_45K.css">
+</head><body>
+<div id="intro" role="status" aria-label="Загрузка"><div class="lockup"><img src="./mark.svg?v=matiffi-milk-2" alt="Matiffi"><i>/</i><svg viewBox="0 0 74 40" fill="currentColor"><path d="M0 20 18 5H27L37 0 47 5H56L74 20 56 35H47L37 40 27 35H18Z"/><path d="M10 20 22 10H29L37 6 45 10H52L64 20 52 30H45L37 34 29 30H22Z" fill="none" stroke="var(--base)" stroke-width="2"/><path d="M37 10Q23 28 37 29Q51 28 37 10" fill="var(--base)"/></svg></div><div class="meter"><div></div></div></div>
+<main>
+<div id="pattern"></div>
+<header><button class="logo" data-go="0" aria-label="В начало"><img src="./mark.svg?v=matiffi-milk-2" alt="Matiffi"></button>
+<button id="sound" aria-label="Звук" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="on" d="M16 9q2 3 0 6M19 5q5 7 0 14"/><path class="off" d="m16 10 5 5m0-5-5 5"/></svg></button>
+<button id="menu" aria-label="Разделы сайта" aria-expanded="false" aria-controls="chapters"><span>Банка</span><i></i></button>
+<nav id="chapters" aria-label="Разделы"><button data-go="0">Банка</button><button data-go="1">Этикетка</button><button data-go="2">Состав</button><button data-go="3">Льётся</button><button data-go="4">Варим</button><button data-go="5">Запас</button><button data-go="6">Автор</button></nav>
+</header>
+<section id="hero"><h1 class="wide">СГУЩЁНКА</h1>
+<p class="left">Молоко и сахар.<br>И та самая синяя банка.</p>
+<button class="cue" data-go="1">Листай вниз <span>↓</span></button>
+<button class="action" data-go="3">Открыть банку <span aria-hidden="true">↘</span></button></section>
+<section id="paper"><h2>1939</h2><strong class="left">Узнаёшь<br>без подписи?</strong><p>В 1939 году художница Ираида Фомина придумала сине-белый узор для этикетки сгущённого молока.</p></section>
+<section id="layers"><h2>Молоко<br>Сахар<br>И всё</h2>
+<div class="fact"><b>8,5%</b>молочный жир<br>минимум</div><div class="fact"><b>28,5%</b>сухие вещества<br>молока с жиром<br>минимум</div><div class="fact"><b>43,5%</b>сахароза<br>минимум</div><div class="fact"><b>26,5%</b>влага<br>максимум</div>
+<small>Цельное сгущённое молоко с сахаром <span>ГОСТ 31688–2012</span></small></section>
+<section id="pour"><p>Веди курсор в сторону.<br>Струя потянется следом.</p><h2><span class="wide">ЛЬЁТСЯ</span><span class="wide">МЕДЛЕННО</span></h2></section>
+<section id="cook">
+<h2>От молока до карамели</h2><output for="heat">0:00</output>
+<div id="dessert"><img src="./crepes.webp" alt="Блины со сгущёнкой"><img src="./rolls.webp" alt="Вафельные трубочки"><img src="./nuts.webp" alt="Орешки с варёной сгущёнкой"><strong>К блинам</strong></div>
+<div class="scale"><div class="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><input type="range" min="0" max="240" value="0" id="heat" aria-label="Оттенок сгущёнки"><div><span>Сразу</span><span>1 час</span><span>2 часа</span><span>3 часа</span><span>4 часа</span></div><small>Условная шкала оттенков</small></div>
+</section>
+<section id="stock"><h2 class="wide">ПРО ЗАПАС</h2><p id="instructions">Тяни за бок, чтобы повернуть.<br>За середину, верх или дно — чтобы передвинуть.</p><button class="action" data-go="6">Об авторе <span aria-hidden="true">↓</span></button><div id="play"></div></section>
+<section id="author">
+<div class="seal"><div></div></div>
+<h2 class="wide">MATIFFI</h2>
+<div class="signature"><img src="./mark.svg?v=matiffi-milk-2" alt=""><span>Экспериментальный проект<br>для портфолио Matiffi</span></div>
+<a class="action" href="https://matiffi.github.io/portfolio/" target="_blank" rel="noopener noreferrer">Смотреть портфолио <span>↗</span></a>
+<button class="cue" data-go="0"><span>↺</span> Смотреть ещё раз</button>
+</section>
+<canvas aria-hidden="true"></canvas>
+<div id="wave"><svg viewBox="0 0 1200 90" preserveAspectRatio="none"><path fill="#ffefce" stroke="#fff9ec" stroke-width="6" d="M-5 40 Q100 0 200 40 T400 40 T600 40 T800 40 T1000 40 T1205 40V100H-5Z"/></svg></div>
+<div id="progress"></div>
+</main></body></html>

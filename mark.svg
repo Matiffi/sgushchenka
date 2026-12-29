@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 382 184">
+  <defs>
+    <clipPath id="stripe"><path d="M0 183 53 38Q67 2 110 2h20L61 183Z"/></clipPath>
+  </defs>
+  <path fill="#b9efff" d="M0 183 53 38Q67 2 110 2h20L61 183Z"/>
+  <path fill="#fffdf4" fill-rule="evenodd" d="M71 183 132 27Q155 0 196 0q38 0 52 29Q275 0 316 0c52 0 78 36 61 85l-36 98h-61l21-94q6-30-21-30-24 0-35 30l-35 94h-68l33-94q11-30-18-30-33 0-51 49l-28 75Zm241-105v61l50-31Z"/>
+  <g clip-path="url(#stripe)">
+    <path fill="#fffdf4" d="M0 0H120L55 184H0Z"/>
+    <path fill="none" stroke="#1b348d" stroke-width="14" d="M0 48 59 92 116 48M0 82 59 126 116 82"/>
+    <path fill="none" stroke="#0095df" stroke-width="9" d="M0 111 59 155 116 111"/>
+  </g>
+</svg>
